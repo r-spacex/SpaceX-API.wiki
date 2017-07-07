@@ -1,4 +1,4 @@
-## API Docs
+## API Usage
 
 * Company Info
 * Vehicle Info
