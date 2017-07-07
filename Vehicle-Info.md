@@ -1,5 +1,3 @@
-## Request Info
-
 Get all vehicle information
 ```http
 GET https://api.spacexdata.com/vehicles
