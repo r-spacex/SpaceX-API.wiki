@@ -24,25 +24,36 @@
 [Detailed Core Info](https://github.com/r-spacex/SpaceX-API/wiki/Core-Details)
 
 </div>
+<br></br>
+<br></br>
 
-### Local Development
+## Local Development
 
-1. Clone the repo
-2. Make sure you have Ruby 2.x or greater installed
-3. Make sure you have bundler installed
+* Clone the repo
+* Make sure you have Ruby 2.x or greater installed
+* Make sure you have bundler installed
 ```ruby
 gem install bundler
 ```
-4. cd into the repo, and run the following
-This will install all the gems required for the program to run
-```ruby
+* cd into the repo, and run the following. This will install all the gems required for the program to run
+```bash
 bundle install
 ```
 
-5. To start the web server, run the following
-```ruby
+* The web server will only allow connections with an api subdomain. To set localhost with an api subdomain, run the following
+```bash
+vim /etc/hosts
+```
+and add the following under localhost
+```bash
+127.0.0.1   api.example.com
+```
+
+* To start the web server, run the following
+```bash
 bundle exec rackup
 ```
-The Web server will start on port 9292
-
-6. 
+* The Web server will start on port 9292. Use the following url.
+```http
+http://api.example.com:9292
+```
