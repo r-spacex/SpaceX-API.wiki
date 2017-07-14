@@ -46,7 +46,7 @@ docker build -t spacex-api .
 ```
 * After this builds, you can run with:
 ```docker
-run -h localhost -p 9292:9292 spacex-api
+docker run -h localhost -p 9292:9292 spacex-api
 ```
 
 ### Manual Option
