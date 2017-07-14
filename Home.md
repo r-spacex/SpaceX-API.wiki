@@ -29,7 +29,7 @@
 
 ## Local Development
 
-**Docker**
+### Docker
 * Clone repo
 * Make sure Docker is installed & running
 * cd into repo and run:
@@ -49,7 +49,7 @@ and add the following under localhost
 run -h localhost -p 9292:9292 spacex-api
 ```
 
-**Manual Option**
+### Manual Option
 
 * Clone the repo
 * Make sure you have Ruby 2.x or greater installed
