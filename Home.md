@@ -32,10 +32,6 @@
 ### Docker
 * Clone repo
 * Make sure Docker is installed & running
-* cd into repo and run:
-```docker
-docker build -t spacex-api .
-```
 * The web server will only allow connections with an api subdomain. To set localhost with an api subdomain, run the following
 ```bash
 vim /etc/hosts
@@ -43,6 +39,10 @@ vim /etc/hosts
 and add the following under localhost
 ```bash
 127.0.0.1   api.example.com
+```
+* cd into repo and run:
+```docker
+docker build -t spacex-api .
 ```
 * After this builds, you can run with:
 ```docker
