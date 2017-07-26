@@ -32,7 +32,12 @@
 ### Docker
 * Clone repo
 * Make sure Docker is installed & running
-
+```Docker
+docker pull jakewmeyer/spacex-api
+```
+```Docker
+docker run -p 9292:9292  jakewmeyer/spacex-api
+```
 
 ### Manual Option
 
