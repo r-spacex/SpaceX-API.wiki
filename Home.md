@@ -32,22 +32,7 @@
 ### Docker
 * Clone repo
 * Make sure Docker is installed & running
-* The web server will only allow connections with an api subdomain. To set localhost with an api subdomain, run the following
-```bash
-vim /etc/hosts
-```
-and add the following under localhost
-```bash
-127.0.0.1   api.example.com
-```
-* cd into repo and run:
-```docker
-docker pull jakewmeyer/spacex-api
-```
-* After this builds, you can run with:
-```docker
-docker run -h localhost -p 8080:8080 jakewmeyer/spacex-api
-```
+
 
 ### Manual Option
 
@@ -62,20 +47,11 @@ gem install bundler
 bundle install
 ```
 
-* The web server will only allow connections with an api subdomain. To set localhost with an api subdomain, run the following
-```bash
-vim /etc/hosts
-```
-and add the following under localhost
-```bash
-127.0.0.1   api.example.com
-```
-
 * To start the web server, run the following
 ```bash
 bundle exec rackup
 ```
 * The Web server will start on port 9292. Use the following url.
 ```http
-http://api.example.com:9292
+http://localhost:9292/v1/
 ```
