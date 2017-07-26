@@ -32,11 +32,14 @@
 ### Docker
 * Clone repo
 * Make sure Docker is installed & running
-```Docker
+```docker
 docker pull jakewmeyer/spacex-api
 ```
-```Docker
+```docker
 docker run -p 9292:9292  jakewmeyer/spacex-api
+```
+```HTTP
+http://localhost:9292/v1/
 ```
 
 ### Manual Option
