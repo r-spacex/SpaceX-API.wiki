@@ -42,11 +42,11 @@ and add the following under localhost
 ```
 * cd into repo and run:
 ```docker
-docker build -t spacex-api .
+docker pull jakewmeyer/spacex-api
 ```
 * After this builds, you can run with:
 ```docker
-docker run -h localhost -p 9292:9292 spacex-api
+docker run -h localhost -p 8080:8080 jakewmeyer/spacex-api
 ```
 
 ### Manual Option
