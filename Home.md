@@ -30,7 +30,6 @@
 ## Local Development
 
 ### Docker
-* Clone repo
 * Make sure Docker is installed & running
 ```docker
 docker pull jakewmeyer/spacex-api
