@@ -4,7 +4,7 @@ GET https://spacexdata.com/api/v1/launches
 ```
 Get latest launch
 ```http
-GET https://api.spacexdata.com/launches/latest
+GET https://spacexdata.com/api/v1/launches/latest
 ```
 Get past launches by year
 ```http
