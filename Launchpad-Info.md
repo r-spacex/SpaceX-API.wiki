@@ -1,4 +1,4 @@
 Get launchpad information
 ```http
-GET https://api.spacexdata.com/launchpads
+GET https://spacexdata.com/api/v1/launchpads
 ```

@@ -1,11 +1,11 @@
 Get all vehicle information
 ```http
-GET https://api.spacexdata.com/vehicles
+GET https://spacexdata.com/api/v1/vehicles
 ```
 
 Get specific vehicle information
 ```http
-GET https://api.spacexdata.com/vehicles/falcon9
-GET https://api.spacexdata.com/vehicles/falconheavy
-GET https://api.spacexdata.com/vehicles/dragon
+GET https://spacexdata.com/api/v1/vehicles/falcon9
+GET https://spacexdata.com/api/v1/vehicles/falconheavy
+GET https://spacexdata.com/api/v1/vehicles/dragon
 ```
