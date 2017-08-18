@@ -12,5 +12,5 @@ GET https://api.spacexdata.com/v1/launches?year=2017
 ```
 Get past launches in a date range
 ```http
-GET https://api.spacexdata.com/v1/launches?from=2011-01-20&to=2017-05-25
+GET https://api.spacexdata.com/v1/launches?start=2011-01-20&final=2017-05-25
 ```
