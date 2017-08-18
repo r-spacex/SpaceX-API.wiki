@@ -30,35 +30,40 @@
 ## Local Development
 
 ### Docker
+
 * Make sure Docker is installed & running
 ```docker
 docker pull jakewmeyer/spacex-api
 ```
 ```docker
-docker run -p 9292:9292  jakewmeyer/spacex-api
+docker run -p 5000:5000  jakewmeyer/spacex-api
 ```
 ```HTTP
-http://localhost:9292/v1/
+http://localhost:5000/v1/
 ```
 
 ### Manual Option
 
 * Clone the repo
-* Make sure you have Ruby 2.x or greater installed
-* Make sure you have bundler installed
-```ruby
-gem install bundler
-```
-* cd into the repo, and run the following. This will install all the gems required for the program to run
+* Make sure you have the latest version of [Node.js](https://nodejs.org/en/) installed
+* Make sure you have [NPM](https://www.npmjs.com/) installed
+
+* cd into the repo, and run the following. This will install all production + dev dependancies
 ```bash
-bundle install
+npm install
 ```
 
-* To start the web server, run the following
+* To start the application, run the following
 ```bash
-bundle exec rackup
+npm start
 ```
-* The Web server will start on port 9292. Use the following url.
+
+* The Web server will start on port 5000. Use the following url.
 ```http
-http://localhost:9292/v1/
+http://localhost:5000/v1/
+```
+
+* To run all unit/integration tests
+```bash
+npm test
 ```
