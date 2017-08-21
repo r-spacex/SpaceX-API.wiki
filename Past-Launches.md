@@ -6,6 +6,10 @@ Get latest launch
 ```http
 GET https://api.spacexdata.com/v1/launches/latest
 ```
+Get past launches by launch site
+```http
+GET https://api.spacexdata.com/v1/launches?site=vafb_slc_4e
+```
 Get past launches by year
 ```http
 GET https://api.spacexdata.com/v1/launches?year=2017
