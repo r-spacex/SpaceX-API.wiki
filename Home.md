@@ -2,7 +2,7 @@
 
 ![Imgur](http://i.imgur.com/7ReuiPC.png)
 
-### Welcome to the r/SpaceX REST API Docs
+### Welcome to the r/SpaceX API Docs!
 
 <br></br>
 **API Usage Documentation**
