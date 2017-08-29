@@ -1,5 +1,3 @@
-## Local Development
-
 ### Docker
 
 * Make sure Docker is installed & running
