@@ -8,3 +8,4 @@
 * [Launches by serial #](https://github.com/r-spacex/SpaceX-API/wiki/Launches-By-Serial)
 * [Detailed Capsule Info](https://github.com/r-spacex/SpaceX-API/wiki/Capsule-Detail)
 * [Detailed Core Info](https://github.com/r-spacex/SpaceX-API/wiki/Core-Details)
+* [Local Development](https://github.com/r-spacex/SpaceX-API/wiki/Local-Development)
