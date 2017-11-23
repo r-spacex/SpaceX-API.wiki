@@ -8,7 +8,7 @@ docker pull jakewmeyer/spacex-api
 docker run -p 5000:5000  jakewmeyer/spacex-api
 ```
 ```HTTP
-http://localhost:5000/v1/
+http://localhost:5000/v2/
 ```
 
 ### Manual Option
@@ -29,7 +29,7 @@ npm start
 
 * The Web server will start on port 5000. Use the following url.
 ```http
-http://localhost:5000/v1/
+http://localhost:5000/v2/
 ```
 
 * To run all unit/integration tests
