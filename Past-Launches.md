@@ -1,28 +1,42 @@
-Get all past launches
-```http
-GET https://api.spacexdata.com/v1/launches
-```
 Get latest launch
 ```http
-GET https://api.spacexdata.com/v1/launches/latest
+GET https://api.spacexdata.com/v2/launches/latest
 ```
-Get past launches by launch site
+Get all past launches
 ```http
-GET https://api.spacexdata.com/v1/launches?site=vafb_slc_4e
+GET https://api.spacexdata.com/v2/launches
 ```
-Get past launches with ASDS landings
+All past launches can be filtered though any conbination of the following querystrings
+
 ```http
-GET https://api.spacexdata.com/v1/launches/asds
+GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&core_reuse=true&orbit=LEO
 ```
-Get past launches with RTLS landings
-```http
-GET https://api.spacexdata.com/v1/launches/rtls
-```
-Get past launches by year
-```http
-GET https://api.spacexdata.com/v1/launches?year=2017
-```
-Get past launches in a date range
-```http
-GET https://api.spacexdata.com/v1/launches?start=2011-01-20&final=2017-05-25
-```
+
+| Query Stings  | Description | Sample Input |
+| ------------- | ------------- | ------------- |
+| start & final  | Filter by a data range | start=2015-09-21&final=2017-05-11  |
+| flight\_number  | Filter by flight number  | flight\_number=48  |
+| launch\_year  | Filter by year  | launch_year=2017  |
+| launch\_date\_utc  | Filter by UTC timestamp  | launch\_date_utc=2017-10-09T12:37:00Z  |
+| launch\_date\_local  | Filter by local ISO timestamp  | launch\_date\_local=2017-10-09T05:37:00-07:00  |
+| rocket\_id  | Filter by rocket id  | rocket_id=falcon9  |
+| rocket\_name  | Filter by rocket name  | rocket_name=Falcon+9  |
+| rocket\_type  | Filter by rocket type  | rocket_type=FT  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
