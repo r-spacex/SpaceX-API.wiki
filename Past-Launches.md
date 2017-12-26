@@ -88,6 +88,7 @@ Response
 
 | Query Stings  | Description |
 | ------------- | ------------- |
+| order  | Change result ordering by `asc` or `desc` |
 | start & final  | Filter by a data range |
 | flight\_number  | Filter by flight number  |
 | launch\_year  | Filter by year  |
