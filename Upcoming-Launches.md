@@ -14,6 +14,7 @@ GET https://api.spacexdata.com/v2/launches/upcoming?launch_year=2017&rocket_id=f
 
 | Query Stings  | Description |
 | ------------- | ------------- |
+| order  | Change result ordering by `asc` or `desc` |
 | start & final  | Filter by a data range |
 | flight\_number  | Filter by flight number  |
 | launch\_year  | Filter by year  |
