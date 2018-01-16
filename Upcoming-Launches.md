@@ -2,7 +2,7 @@ Get all upcoming launches
 ```http
 GET https://api.spacexdata.com/v2/launches/upcoming
 ```
-All upcoming launches can be filtered though any conbination of the following querystrings
+All upcoming launches can be filtered though any combination of the following query strings
 
 ```http
 GET https://api.spacexdata.com/v2/launches/upcoming?launch_year=2017&rocket_id=falcon9&core_reuse=true&orbit=LEO
