@@ -6,7 +6,7 @@ Get all past launches
 ```http
 GET https://api.spacexdata.com/v2/launches
 ```
-All past launches can be filtered though any conbination of the following querystrings
+All past launches can be filtered though any combination of the following query strings
 
 ```http
 GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&core_reuse=true&core_serial=B1029
