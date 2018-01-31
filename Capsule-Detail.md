@@ -2,9 +2,13 @@ Get detailed info on all capsules
 ```http
 GET https://api.spacexdata.com/v2/parts/caps
 ```
+Get specific capsule data
+```http
+GET https://api.spacexdata.com/v2/parts/caps/C113 
+```
 Filter all capsules by using any combination of these querystrings
 ```http
-GET https://api.spacexdata.com/v2/parts/caps?capsule_serial=C113
+GET https://api.spacexdata.com/v2/parts/caps?status=active
 ```
 Response
 ```json
