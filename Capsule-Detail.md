@@ -15,6 +15,7 @@ Response
 [
     {
         "capsule_serial": "C113",
+        "capsule_id": "dragon1",
         "status": "active",
         "original_launch": "2017-08-14T16:31:00Z",
         "missions": [
@@ -30,6 +31,7 @@ Response
 | Query Stings  | Description |
 | ------------- | ------------- |
 | capsule_serial  | Filter by capsule serial # |
+| capsule_id  | Filter by capsule id |
 | status  | Filter by capsule status  |
 | original_launch  | Filter by original launch date  |
 | missions  | Filter by flight missions  |
