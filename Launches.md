@@ -97,7 +97,7 @@ Sample Response
 ####
 ####
 
-| Query Stings  | Description |
+| Query Strings  | Description |
 | ------------- | ------------- |
 | id  | Use `true` to show mongo document id's |
 | flight\_id  | Filter launches by mongo document id |
