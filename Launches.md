@@ -11,7 +11,15 @@ All past launches can be filtered though any combination of the following query 
 ```http
 GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&core_reuse=true&core_serial=B1029
 ```
-Response
+Get all upcoming launches
+```http
+GET https://api.spacexdata.com/v2/launches/upcoming
+```
+Get all upcoming and past launches
+```http
+GET https://api.spacexdata.com/v2/launches/all
+```
+Sample Response
 ```json
 [
   {
@@ -89,6 +97,8 @@ Response
 
 | Query Stings  | Description |
 | ------------- | ------------- |
+| id  | Use `true` to show mongo document id's |
+| flight\_id  | Filter launches by mongo document id |
 | order  | Change result ordering by `asc` or `desc` |
 | start & final  | Filter by a date range |
 | flight\_number  | Filter by flight number  |
