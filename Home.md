@@ -15,9 +15,7 @@
 
 [Launchpad Data](https://github.com/r-spacex/SpaceX-API/wiki/Launchpad-Info)
 
-[Past Launches](https://github.com/r-spacex/SpaceX-API/wiki/Past-Launches)
-
-[Upcoming Launches](https://github.com/r-spacex/SpaceX-API/wiki/Upcoming-Launches)
+[Launches](https://github.com/r-spacex/SpaceX-API/wiki/Past-Launches)
 
 [Detailed Capsule Data](https://github.com/r-spacex/SpaceX-API/wiki/Capsule-Detail)
 
