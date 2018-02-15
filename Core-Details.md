@@ -33,6 +33,7 @@ Response
 | Query Stings  | Description |
 | ------------- | ------------- |
 | core_serial  | Filter by core serial # |
+| block  | Filter by core block number  |
 | status  | Filter by flight status  |
 | original_launch  | Filter by original launch date  |
 | missions  | Filter by flight missions  |
