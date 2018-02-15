@@ -41,6 +41,7 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 | core_serial  | Filter by core serial #  |
 | cap_serial  | Filter by dragon capsule serial #  |
 | core_flight  | Filter by core flight number  |
+| block  | Filter by core block number  |
 | core_reuse  | Filter by core reusability  |
 | side\_core1_reuse  | Filter by Falcon Heavy side core 1 reuse  |
 | side\_core2_reuse | Filter by Falcon Heavy side core 2 reuse  |
