@@ -15,6 +15,7 @@ Response
 [
     {
         "core_serial": "B1041",
+        "block": 4,
         "status": "active",
         "original_launch": "2017-10-09T12:37:00Z",
         "missions": [
