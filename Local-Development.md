@@ -1,38 +1,12 @@
 ### Docker
 
-* Make sure Docker is installed & running
+* Make sure Docker is installed & runnning
+```bash
+git clone https://github.com/r-spacex/SpaceX-API.git && cd SpaceX-API
+```
 ```docker
-docker pull jakewmeyer/spacex-api
+docker-compose build
 ```
 ```docker
-docker run -p 5000:5000  jakewmeyer/spacex-api
-```
-```HTTP
-http://localhost:5000/v2/
-```
-
-### Manual Option
-
-* Clone the repo
-* Make sure you have the latest version of [Node.js](https://nodejs.org/en/) installed
-* Make sure you have [NPM](https://www.npmjs.com/) installed
-
-* cd into the repo, and run the following. This will install all production + dev dependancies
-```bash
-npm install
-```
-
-* To start the application, run the following
-```bash
-npm start
-```
-
-* The Web server will start on port 5000. Use the following url.
-```http
-http://localhost:5000/v2/
-```
-
-* To run all unit/integration tests
-```bash
-npm test
+docker-compose up
 ```
