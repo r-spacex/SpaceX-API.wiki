@@ -1,6 +1,6 @@
 ### Docker
 
-* Make sure Docker is installed & runnning
+* Make sure Docker is installed & running
 ```bash
 git clone https://github.com/r-spacex/SpaceX-API.git && cd SpaceX-API
 ```
