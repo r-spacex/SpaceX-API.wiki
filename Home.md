@@ -1,13 +1,16 @@
 <div align="center">
 ### Welcome to the r/SpaceX API Docs!
 <br></br>
+</div>
 
 ## Introduction
 This collection of documents describes the resources and functions that make up the r/SpaceX API. 
 
 ## Authentication
+No authentication is required to use this public API
 
 ## Rate Limiting
+No rate limiting is implemented at this time, but please be respectful with your usage
 
 ## Endpoints
 
@@ -24,5 +27,3 @@ This collection of documents describes the resources and functions that make up 
 [Detailed Capsule Data](https://github.com/r-spacex/SpaceX-API/wiki/Capsule-Detail)
 
 [Detailed Core Data](https://github.com/r-spacex/SpaceX-API/wiki/Core-Details)
-
-</div>
