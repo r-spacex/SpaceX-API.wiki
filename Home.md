@@ -1,11 +1,15 @@
 <div align="center">
-
-![Imgur](http://i.imgur.com/7ReuiPC.png)
-
 ### Welcome to the r/SpaceX API Docs!
-
 <br></br>
-**API Usage Documentation**
+
+## Introduction
+This collection of documents describes the resources and functions that make up the r/SpaceX API. 
+
+## Authentication
+
+## Rate Limiting
+
+## Endpoints
 
 [Company Data](https://github.com/r-spacex/SpaceX-API/wiki/Company-Info)
 
