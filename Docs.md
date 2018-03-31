@@ -1,8 +1,3 @@
-<div align="center">
-### Welcome to the r/SpaceX API Docs!
-<br></br>
-</div>
-
 ## Introduction
 This collection of documents describes the resources and functions that make up the r/SpaceX API. 
 
