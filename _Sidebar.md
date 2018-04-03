@@ -18,4 +18,4 @@
 
 **Clients**
 
-* [Node.js](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/)
+* [Thomas-Smyth/SpaceX-API-Wrapper (Node.js)](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/)
