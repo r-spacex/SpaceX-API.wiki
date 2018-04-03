@@ -16,6 +16,4 @@
 
 * [Local Dev Setup](https://github.com/r-spacex/SpaceX-API/wiki/Local-Development)
 
-**Clients**
-
-* [Thomas-Smyth/SpaceX-API-Wrapper (Node.js)](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/)
+[API Clients](https://github.com/r-spacex/SpaceX-API/wiki/API-Clients)
