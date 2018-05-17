@@ -3,6 +3,10 @@ Get latest launch
 ```http
 GET https://api.spacexdata.com/v2/launches/latest
 ```
+Get next launch
+```http
+GET https://api.spacexdata.com/v2/launches/next
+```
 Get all past launches
 ```http
 GET https://api.spacexdata.com/v2/launches
