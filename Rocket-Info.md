@@ -8,4 +8,5 @@ Get specific rocket information
 GET https://api.spacexdata.com/v2/rockets/falcon1
 GET https://api.spacexdata.com/v2/rockets/falcon9
 GET https://api.spacexdata.com/v2/rockets/falconheavy
+GET https://api.spacexdata.com/v2/rockets/bfr
 ```
