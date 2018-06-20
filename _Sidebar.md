@@ -16,4 +16,6 @@
 
 * [Local Dev Setup](https://github.com/r-spacex/SpaceX-API/wiki/Local-Development)
 
+**Misc**
+
 [API Clients](https://github.com/r-spacex/SpaceX-API/wiki/API-Clients)
