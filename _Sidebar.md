@@ -18,4 +18,4 @@
 
 **Misc**
 
-[API Clients](https://github.com/r-spacex/SpaceX-API/wiki/API-Clients)
+* [API Clients](https://github.com/r-spacex/SpaceX-API/wiki/API-Clients)
