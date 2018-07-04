@@ -2,14 +2,12 @@ Get detailed info on all cores
 ```http
 GET https://api.spacexdata.com/v2/parts/cores
 ```
+
 Get specific core data
 ```http
 GET https://api.spacexdata.com/v2/parts/cores/B1041
 ```
-Filter cores by using any combination of these querystrings
-```http
-GET https://api.spacexdata.com/v2/parts/cores?status=active
-```
+
 Response
 ```json
 {
@@ -29,6 +27,11 @@ Response
   "water_landing": false,
   "details": "Will fly expendable on Iridium NEXT 41-50"
 }
+```
+
+Filter cores by using any combination of these querystrings
+```http
+GET https://api.spacexdata.com/v2/parts/cores?status=active
 ```
 
 | Query Stings  | Description |
