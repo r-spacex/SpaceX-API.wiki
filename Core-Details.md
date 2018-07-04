@@ -8,7 +8,7 @@ Get specific core data
 GET https://api.spacexdata.com/v2/parts/cores/B1041
 ```
 
-Response
+Sample Response
 ```json
 {
   "core_serial": "B1041",
