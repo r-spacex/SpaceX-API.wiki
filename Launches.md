@@ -3,18 +3,22 @@ Get latest launch
 ```http
 GET https://api.spacexdata.com/v2/launches/latest
 ```
+
 Get next launch
 ```http
 GET https://api.spacexdata.com/v2/launches/next
 ```
+
 Get all past launches
 ```http
 GET https://api.spacexdata.com/v2/launches
 ```
+
 Get all upcoming launches
 ```http
 GET https://api.spacexdata.com/v2/launches/upcoming
 ```
+
 Get all upcoming and past launches
 ```http
 GET https://api.spacexdata.com/v2/launches/all
@@ -25,6 +29,7 @@ All launches can be filtered though any combination of the following query strin
 ```http
 GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&core_reuse=true&core_serial=B1029
 ```
+
 ## Querystring Response Notes
 * By default, this endpoint returns an array of JSON objects when queried
 * If no match is found when using querystring filtering, an empty array is returned `[]` with a 200 response code
@@ -72,74 +77,92 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 | 404  | Returns  `"error": "No results found"` |
 
 ## Sample Response
-```
-{
-    "flight_number": 58,
+```json
+[
+  {
+    "flight_number": 63,
+    "mission_name": "SES-12",
     "launch_year": "2018",
-    "launch_date_unix": 1522419231,
-    "launch_date_utc": "2018-03-30T14:13:51Z",
-    "launch_date_local": "2018-03-30T07:13:51-08:00",
+    "launch_date_unix": 1528087500,
+    "launch_date_utc": "2018-06-04T04:45:00.000Z",
+    "launch_date_local": "2018-06-04T00:45:00-04:00",
     "rocket": {
-        "rocket_id": "falcon9",
-        "rocket_name": "Falcon 9",
-        "rocket_type": "FT",
-        "first_stage": {
-            "cores": [
-                {
-                    "core_serial": "B1041",
-                    "flight": 2,
-                    "block": 4,
-                    "reused": true,
-                    "land_success": null,
-                    "landing_type": null,
-                    "landing_vehicle": null
-                }
-            ]
-        },
-        "second_stage": {
-            "payloads": [
-                {
-                    "payload_id": "Iridium NEXT 5",
-                    "reused": false,
-                    "customers": [
-                        "Iridium Communications"
-                    ],
-                    "payload_type": "Satellite",
-                    "payload_mass_kg": 9600,
-                    "payload_mass_lbs": 21164.38,
-                    "orbit": "PO"
-                }
-            ]
-        }
+      "rocket_id": "falcon9",
+      "rocket_name": "Falcon 9",
+      "rocket_type": "FT",
+      "first_stage": {
+        "cores": [
+          {
+            "core_serial": "B1040",
+            "flight": 2,
+            "block": 4,
+            "reused": true,
+            "land_success": null,
+            "landing_type": null,
+            "landing_vehicle": null
+          }
+        ]
+      },
+      "second_stage": {
+        "block": 5,
+        "payloads": [
+          {
+            "payload_id": "SES-12",
+            "reused": false,
+            "customers": [
+              "SES"
+            ],
+            "payload_type": "Satellite",
+            "payload_mass_kg": 5383.85,
+            "payload_mass_lbs": 11869.4,
+            "orbit": "GTO",
+            "orbit_params": {
+              "reference_system": "geocentric",
+              "regime": "geostationary",
+              "longitude": 95,
+              "semi_major_axis_km": null,
+              "eccentricity": null,
+              "periapsis_km": null,
+              "apoapsis_km": null,
+              "inclination_deg": null,
+              "period_min": null,
+              "lifespan_years": 15
+            }
+          }
+        ]
+      }
     },
     "telemetry": {
-        "flight_club": "https://www.flightclub.io/results/?code=IRD5"
+      "flight_club": "https://www.flightclub.io/result?code=SES12"
     },
     "reuse": {
-        "core": true,
-        "side_core1": false,
-        "side_core2": false,
-        "fairings": false,
-        "capsule": false
+      "core": true,
+      "side_core1": false,
+      "side_core2": false,
+      "fairings": false,
+      "capsule": false
     },
     "launch_site": {
-        "site_id": "vafb_slc_4e",
-        "site_name": "VAFB SLC 4E",
-        "site_name_long": "Vandenberg Air Force Base Space Launch Complex 4E"
+      "site_id": "ccafs_slc_40",
+      "site_name": "CCAFS SLC 40",
+      "site_name_long": "Cape Canaveral Air Force Station Space Launch Complex 40"
     },
     "launch_success": true,
     "links": {
-        "mission_patch": "https://i.imgur.com/QUSoLHy.png",
-        "reddit_campaign": "https://www.reddit.com/r/spacex/comments/82njj5/iridium_next_constellation_mission_5_launch/",
-        "reddit_launch": "https://www.reddit.com/r/spacex/comments/88184i/rspacex_iridium_next_5_official_launch_discussion/",
-        "reddit_recovery": null,
-        "reddit_media": "https://www.reddit.com/r/spacex/comments/88114l/rspacex_iridium5_media_thread_videos_images_gifs/",
-        "presskit": "http://www.spacex.com/sites/spacex/files/iridium-5_press_kit.pdf",
-        "article_link": "https://spaceflightnow.com/2018/03/30/iridium-messaging-network-gets-another-boost-from-spacex/",
-        "video_link": "https://www.youtube.com/watch?v=mp0TW8vkCLg"
+      "mission_patch": "https://images2.imgbox.com/44/ba/fvMeODet_o.png",
+      "mission_patch_small": "https://images2.imgbox.com/4b/b9/oS8ezl6V_o.png",
+      "reddit_campaign": "https://www.reddit.com/r/spacex/comments/8jv0ed/ses12_launch_campaign_thread/",
+      "reddit_launch": "https://www.reddit.com/r/spacex/comments/8o9woj/rspacex_ses12_official_launch_discussion_updates/",
+      "reddit_recovery": null,
+      "reddit_media": "https://www.reddit.com/r/spacex/comments/8oa3k4/rspacex_ses12_media_thread_videos_images_gifs/",
+      "presskit": "http://www.spacex.com/sites/spacex/files/ses-12missionpress_kit_6.2.18.pdf",
+      "article_link": "https://spaceflightnow.com/2018/06/04/multi-mission-telecom-craft-launched-by-spacex-for-ses/",
+      "wikipedia": "https://en.wikipedia.org/wiki/SES-12",
+      "video_link": "https://www.youtube.com/watch?v=2hcM5hqQ45s"
     },
-    "details": "Fifth Iridium NEXT mission to deploy ten Iridium NEXT satellites. Reused booster from third Iridium flight, and although controlled descent was performed, the booster was expended into the ocean. SpaceX planned a second recovery attempt of one half of the fairing using the specially modified boat Mr. Steven. However, the fairing's parafoil twisted during the recovery, which led to water impact at high speed"
-}
+    "details": "The communications satellite serving the Middle East and the Asia-Pacific region at the same place as SES-8, and was the largest satellite built for SES. The first stage Block 4 was expended, while the second stage was Block 5."
+  }
+]
 ```
 
 ## Return Values
