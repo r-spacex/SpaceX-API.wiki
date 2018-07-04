@@ -12,23 +12,23 @@ GET https://api.spacexdata.com/v2/parts/cores?status=active
 ```
 Response
 ```json
-[
-    {
-        "core_serial": "B1041",
-        "block": 4,
-        "status": "active",
-        "original_launch": "2017-10-09T12:37:00Z",
-        "missions": [
-            "Iridium NEXT 21-30"
-        ],
-        "rtls_attempt": false,
-        "rtls_landings": 0,
-        "asds_attempt": true,
-        "asds_landings": 1,
-        "water_landing": false,
-        "details": "In refurbishment"
-    }
-]
+{
+  "core_serial": "B1041",
+  "block": 4,
+  "status": "expended",
+  "original_launch": "2017-10-09T12:37:00.000Z",
+  "original_launch_unix": 1507552620,
+  "missions": [
+    "Iridium NEXT 21-30",
+    "Iridium NEXT 41-50"
+  ],
+  "rtls_attempt": false,
+  "rtls_landings": 0,
+  "asds_attempt": true,
+  "asds_landings": 1,
+  "water_landing": false,
+  "details": "Will fly expendable on Iridium NEXT 41-50"
+}
 ```
 
 | Query Stings  | Description |
