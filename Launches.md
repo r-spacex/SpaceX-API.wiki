@@ -38,10 +38,10 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 ## Query String Options
 | Query Strings  | Description |
 | ------------- | ------------- |
-| id  | Use `true` to show mongo document id's |
+| id  | Set as `true` to show mongo document id's |
 | flight\_id  | Filter launches by mongo document id |
-| order  | Change result ordering by `asc` or `desc` |
-| start & final  | Filter by a date range |
+| order  | Change result ordering by setting values of `asc` or `desc` |
+| start & end  | Include both to sort by date range using any valid javascript date format |
 | flight\_number  | Filter by flight number  |
 | launch\_year  | Filter by year  |
 | launch\_date\_utc  | Filter by UTC timestamp  |
