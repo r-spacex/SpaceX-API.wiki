@@ -31,7 +31,8 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 ```
 
 ## Querystring Response Notes
-* By default, this endpoint returns an array of JSON objects when queried
+* By default, the `launches` endpoint returns an array of JSON objects when queried
+* `launches/next` and `launches/latest` returns one object instead of an array, since only one launch is possible for those endpoints
 * If no match is found when using querystring filtering, an empty array is returned `[]` with a 200 response code
 
 ## Query String Options
