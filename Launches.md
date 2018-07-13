@@ -74,7 +74,7 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 | Code  | Description |
 | ------------- | ------------- |
 | 200  | Returns all launches by default |
-| 404  | Returns  `"error": "No results found"` |
+| 404  | Returns  `Not Found` |
 
 ## Sample Response
 ```json
