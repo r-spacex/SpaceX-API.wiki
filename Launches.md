@@ -36,41 +36,41 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 * If no match is found when using querystring filtering, an empty array is returned `[]` with a 200 response code
 
 ## Query String Options
-| Query Strings  | Description |
-| ------------- | ------------- |
-| id  | Set as `true` to show mongo document id's |
-| flight\_id  | Filter launches by mongo document id |
-| order  | Change result ordering by setting values of `asc` or `desc` |
-| start & end  | Include both to sort by date range using any valid javascript date format |
-| flight\_number  | Filter by flight number  |
-| launch\_year  | Filter by year  |
-| launch\_date\_utc  | Filter by UTC timestamp  |
-| launch\_date\_local  | Filter by local ISO timestamp  |
-| rocket\_id  | Filter by rocket id  |
-| rocket\_name  | Filter by rocket name  |
-| rocket\_type  | Filter by rocket type  |
-| core_serial  | Filter by core serial #  |
-| cap_serial  | Filter by dragon capsule serial #  |
-| core_flight  | Filter by core flight number  |
-| block  | Filter by core block number  |
-| core_reuse  | Filter by core reusability  |
-| side\_core1_reuse  | Filter by Falcon Heavy side core 1 reuse  |
-| side\_core2_reuse | Filter by Falcon Heavy side core 2 reuse  |
-| fairings_reuse | Filter by fairing reuse  |
-| capsule_reuse  | Filter by dragon capsule reuse  |
-| site_id | Filter by launch site id  |
-| site_name  | Filter by launch site name  |
-| site\_name_long  | Filter by long launch site name  |
-| payload_id  | Filter by payload id  |
-| customer | Filter by launch customer  |
-| payload_type  | Filter by payload type  |
-| orbit  | Filter by payload orbit  |
-| launch_success  | Filter by successful launches  |
-| reused  | Filter by launches with reused cores  |
-| land_success  | Filter by sucessful core landings  |
-| landing_type  | Filter by landing method  |
-| landing_vehicle  | Filter by landing vehicle  |
-
+| Query Strings  | Description | Example |
+| ------------- | ------------- | ------------- |
+| id  | Set as `true` to show mongo document id's | `id=true` |
+| flight\_id  | Filter launches by mongo document id | `flight_id=5a9fc479ab70786ba5a1eaaa` |
+| order  | Change result ordering by setting values of `asc` or `desc` | `order=desc` |
+| start & end  | Include both to sort by date range using any valid javascript date format | `start=2017-06-22&end=2017-06-25` |
+| flight\_number  | Filter by flight number  | `flight_number=60` |
+| launch\_year  | Filter by year  | `launch_year=2018` |
+| launch\_date\_utc  | Filter by UTC ISO timestamp  | `launch_date_utc=2017-06-23T19:10:000Z` |
+| launch\_date\_local  | Filter by local ISO timestamp  | `launch_date_local=2017-06-23T15:10:00-04:00` |
+| rocket\_id  | Filter by rocket id  | `rocket_id=falconheavy` |
+| rocket\_name  | Filter by rocket name  | `rocket_name=Falcon+Heavy` |
+| rocket\_type  | Filter by rocket type  | `rocket_type=FT` |
+| core_serial  | Filter by core serial #  | `core_serial=B1045` |
+| cap_serial  | Filter by dragon capsule serial #  | `core_serial=C111` |
+| core_flight  | Filter by number of previous core flights  | `core_flight=2` | 
+| block  | Filter by core block number  | `block=5` |
+| core_reuse  | Filter by core reusability  | `core_reuse=true` |
+| side\_core1_reuse  | Filter by Falcon Heavy side core 1 reuse  | `side_core1_reuse=false` |
+| side\_core2_reuse | Filter by Falcon Heavy side core 2 reuse  | `side_core2_reuse=false` |
+| fairings_reuse | Filter by fairing reuse  | `fairings_reuse=false` |
+| capsule_reuse  | Filter by dragon capsule reuse  | `capsule_reuse=true` |
+| site_id | Filter by launch site id  | `site_id=ksc_lc_39a` |
+| site_name  | Filter by launch site name  | `site_name=KSC+LC+39A` |
+| site\_name_long  | Filter by long launch site name  | `site_name_long=Kennedy+Space+Center+Historic+Launch+Complex+39A` |
+| payload_id  | Filter by payload id  | `payload_id=BulgariaSat-1` |
+| customer | Filter by launch customer  | `customer=Bulgaria+Sat` |
+| payload_type  | Filter by payload type  | `payload_type=Satellite` |
+| orbit  | Filter by payload orbit  | `orbit=GTO` |
+| launch_success  | Filter by successful launches | `launch_success=true` |
+| reused  | Filter by launches with reused cores  | `reused=true` |
+| land_success  | Filter by sucessful core landings  | `land_success=true` |
+| landing_type  | Filter by landing method  | `landing_type=ASDS` |
+| landing_vehicle  | Filter by landing vehicle  | `landing_vehicle=OCISLY` |
+ 
 ## HTTP Response Codes
 | Code  | Description |
 | ------------- | ------------- |
