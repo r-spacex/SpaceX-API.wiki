@@ -78,91 +78,89 @@ GET https://api.spacexdata.com/v2/launches?launch_year=2017&rocket_id=falcon9&co
 
 ## Sample Response
 ```json
-[
-  {
-    "flight_number": 63,
-    "mission_name": "SES-12",
-    "launch_year": "2018",
-    "launch_date_unix": 1528087500,
-    "launch_date_utc": "2018-06-04T04:45:00.000Z",
-    "launch_date_local": "2018-06-04T00:45:00-04:00",
-    "rocket": {
-      "rocket_id": "falcon9",
-      "rocket_name": "Falcon 9",
-      "rocket_type": "FT",
-      "first_stage": {
-        "cores": [
-          {
-            "core_serial": "B1040",
-            "flight": 2,
-            "block": 4,
-            "reused": true,
-            "land_success": null,
-            "landing_type": null,
-            "landing_vehicle": null
+{
+  "flight_number": 60,
+  "mission_name": "TESS",
+  "launch_year": "2018",
+  "launch_date_unix": 1524091860,
+  "launch_date_utc": "2018-04-18T22:51:00.000Z",
+  "launch_date_local": "2018-04-18T18:51:00-04:00",
+  "rocket": {
+    "rocket_id": "falcon9",
+    "rocket_name": "Falcon 9",
+    "rocket_type": "FT",
+    "first_stage": {
+      "cores": [
+        {
+          "core_serial": "B1045",
+          "flight": 1,
+          "block": 4,
+          "reused": false,
+          "land_success": true,
+          "landing_type": "ASDS",
+          "landing_vehicle": "OCISLY"
+        }
+      ]
+    },
+    "second_stage": {
+      "block": 4,
+      "payloads": [
+        {
+          "payload_id": "TESS",
+          "reused": false,
+          "customers": [
+            "NASA"
+          ],
+          "payload_type": "Satellite",
+          "payload_mass_kg": 350,
+          "payload_mass_lbs": 772,
+          "orbit": "HEO",
+          "orbit_params": {
+            "reference_system": "highly-elliptical",
+            "regime": "high-earth",
+            "longitude": null,
+            "semi_major_axis_km": 240000,
+            "eccentricity": 0.55,
+            "periapsis_km": 108000,
+            "apoapsis_km": 375000,
+            "inclination_deg": 37,
+            "period_min": 19728,
+            "lifespan_years": 10
           }
-        ]
-      },
-      "second_stage": {
-        "block": 5,
-        "payloads": [
-          {
-            "payload_id": "SES-12",
-            "reused": false,
-            "customers": [
-              "SES"
-            ],
-            "payload_type": "Satellite",
-            "payload_mass_kg": 5383.85,
-            "payload_mass_lbs": 11869.4,
-            "orbit": "GTO",
-            "orbit_params": {
-              "reference_system": "geocentric",
-              "regime": "geostationary",
-              "longitude": 95,
-              "semi_major_axis_km": null,
-              "eccentricity": null,
-              "periapsis_km": null,
-              "apoapsis_km": null,
-              "inclination_deg": null,
-              "period_min": null,
-              "lifespan_years": 15
-            }
-          }
-        ]
-      }
-    },
-    "telemetry": {
-      "flight_club": "https://www.flightclub.io/result?code=SES12"
-    },
-    "reuse": {
-      "core": true,
-      "side_core1": false,
-      "side_core2": false,
-      "fairings": false,
-      "capsule": false
-    },
-    "launch_site": {
-      "site_id": "ccafs_slc_40",
-      "site_name": "CCAFS SLC 40",
-      "site_name_long": "Cape Canaveral Air Force Station Space Launch Complex 40"
-    },
-    "launch_success": true,
-    "links": {
-      "mission_patch": "https://images2.imgbox.com/44/ba/fvMeODet_o.png",
-      "mission_patch_small": "https://images2.imgbox.com/4b/b9/oS8ezl6V_o.png",
-      "reddit_campaign": "https://www.reddit.com/r/spacex/comments/8jv0ed/ses12_launch_campaign_thread/",
-      "reddit_launch": "https://www.reddit.com/r/spacex/comments/8o9woj/rspacex_ses12_official_launch_discussion_updates/",
-      "reddit_recovery": null,
-      "reddit_media": "https://www.reddit.com/r/spacex/comments/8oa3k4/rspacex_ses12_media_thread_videos_images_gifs/",
-      "presskit": "http://www.spacex.com/sites/spacex/files/ses-12missionpress_kit_6.2.18.pdf",
-      "article_link": "https://spaceflightnow.com/2018/06/04/multi-mission-telecom-craft-launched-by-spacex-for-ses/",
-      "wikipedia": "https://en.wikipedia.org/wiki/SES-12",
-      "video_link": "https://www.youtube.com/watch?v=2hcM5hqQ45s"
-    },
-    "details": "The communications satellite serving the Middle East and the Asia-Pacific region at the same place as SES-8, and was the largest satellite built for SES. The first stage Block 4 was expended, while the second stage was Block 5."
-  }
-]
+        }
+      ]
+    }
+  },
+  "telemetry": {
+    "flight_club": "https://www.flightclub.io/results/?code=TESS"
+  },
+  "reuse": {
+    "core": true,
+    "side_core1": false,
+    "side_core2": false,
+    "fairings": false,
+    "capsule": false
+  },
+  "launch_site": {
+    "site_id": "ccafs_slc_40",
+    "site_name": "CCAFS SLC 40",
+    "site_name_long": "Cape Canaveral Air Force Station Space Launch Complex 40"
+  },
+  "launch_success": true,
+  "links": {
+    "mission_patch": "https://images2.imgbox.com/7d/2c/pYXpOVCz_o.png",
+    "mission_patch_small": "https://images2.imgbox.com/ca/54/EEGqRRto_o.png",
+    "reddit_campaign": "https://www.reddit.com/r/spacex/comments/88l46q/tess_launch_campaign_thread/",
+    "reddit_launch": "https://www.reddit.com/r/spacex/comments/8cm61o/rspacex_tess_official_launch_discussion_updates/",
+    "reddit_recovery": null,
+    "reddit_media": "https://www.reddit.com/r/spacex/comments/8cmzop/rspacex_tess_media_thread_videos_images_gifs/",
+    "presskit": "http://www.spacex.com/sites/spacex/files/tesspresskitfinal417.pdf",
+    "article_link": "https://spaceflightnow.com/2018/04/19/all-sky-surveyor-launched-from-cape-canaveral-on-the-hunt-for-exoplanets/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite",
+    "video_link": "https://www.youtube.com/watch?v=aY-0uBIYYKk"
+  },
+  "details": "Part of the Explorers program, this space telescope is intended for wide-field search of exoplanets transiting nearby stars. It is the first NASA high priority science mission launched by SpaceX. It was the first time SpaceX launched a scientific satellite not primarily intended for Earth observations. The second stage placed it into a high-Earth elliptical orbit, after which the satellite's own booster will perform complex maneuvers including a lunar flyby, and over the course of two months, reach a stable, 2:1 resonant orbit with the Moon. In January 2018, SpaceX received NASA's Launch Services Program Category 2 certification of its Falcon 9 'Full Thrust', certification which is required for launching medium risk missions like TESS. It was the last launch of a new Block 4 booster, and marked the 24th successful recovery of the booster. An experimental water landing was performed in order to attempt fairing recovery."
+}
 ```
 
 ## Return Values
